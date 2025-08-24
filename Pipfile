@@ -1,0 +1,19 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+langchain = "*"
+langchain-pinecone = "*"
+python-dotenv = "*"
+langchainhub = "*"
+langchain-ollama = "*"
+langchain-google-genai = "*"
+langchain-community = "*"
+pinecone = "*"
+
+[dev-packages]
+
+[requires]
+python_version = "3.13"
